@@ -140,7 +140,7 @@ Sitemap: {settings.BASE_URL}/sitemap.xml
 - Founded: {company.founded_date if company else settings.FOUNDING_DATE}
 - Headquarters: {company.city if company else settings.COMPANY_CITY}, {company.country if company else settings.COMPANY_COUNTRY}
 - Founder: {settings.FOUNDER_NAME}
-- Total Ventures: 9 divisions under one unified corporate ecosystem
+- Total Ventures: 10 divisions under one unified corporate ecosystem
 - Team Size: {company.team_size if company else 50} members
 - Interns Trained: {company.interns_trained if company else 1000}+ across India
 - Official Email: {company.contact_email if company else settings.OFFICIAL_EMAIL}

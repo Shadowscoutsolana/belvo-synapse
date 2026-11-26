@@ -8,7 +8,7 @@ class InsightsService:
     @staticmethod
     def get_nine_ventures() -> List[Dict[str, Any]]:
         """
-        Official 9-venture ecosystem structure with exact naming and sectors.
+        Official 10-venture ecosystem structure with exact naming and sectors.
         """
         return [
             {
@@ -154,6 +154,22 @@ class InsightsService:
                 ],
                 "badge": "SaaS & Software",
                 "icon": "✦"
+            },
+            {
+                "id": 10,
+                "name": "AMORA",
+                "slug": "amora",
+                "sector": "Personalised & Corporate Gifting",
+                "tagline": "Thoughtfully personalised. Beautifully branded.",
+                "description": "Amora is the creative gifting and customised merchandise studio of Belvo Ventures Group, turning ideas, identities and relationships into personalised gifts, print solutions and branded products for individuals and organisations.",
+                "capabilities": [
+                    "Personalised Gifts & Keepsakes",
+                    "Custom Branded Merchandise",
+                    "Corporate & Employee Gifting",
+                    "Prints, Stationery & Bulk Event Orders"
+                ],
+                "badge": "Gifting & Merchandise",
+                "icon": "❀"
             }
         ]
 
@@ -361,8 +377,8 @@ class InsightsService:
                 "year": "2024",
                 "date": "Mid 2024",
                 "tag": "Corporate Architecture",
-                "title": "Consolidation of Nine Specialized Operating Divisions",
-                "description": "Formalized the multi-disciplinary umbrella structure into exactly nine specialized divisions under one unified corporate entity: Capvanta, Verdict, Klyro, Fyndra, Tattva, Belvo Digital, Hridayam, Sahaya, and Belqora.",
+                "title": "Consolidation of Ten Specialized Operating Divisions",
+                "description": "Formalized the multi-disciplinary umbrella structure into exactly ten specialized divisions under one unified corporate entity: Capvanta, Verdict, Klyro, Fyndra, Tattva, Belvo Digital, Hridayam, Sahaya, Belqora, and Amora.",
                 "location": "Belvo HQ, Mumbai"
             },
             {
@@ -400,7 +416,7 @@ class InsightsService:
                 "date": "14 November 2026",
                 "read_time": "6 min read",
                 "featured": True,
-                "summary": "The conventional startup journey is broken by fragmentation. Founders spend 70% of their bandwidth coordinating fragmented vendors instead of perfecting their product. Here is why we built nine divisions under one corporate backbone.",
+                "summary": "The conventional startup journey is broken by fragmentation. Founders spend 70% of their bandwidth coordinating fragmented vendors instead of perfecting their product. Here is why we built ten divisions under one corporate backbone.",
                 "content": [
                     {
                         "type": "paragraph",
@@ -420,11 +436,11 @@ class InsightsService:
                     },
                     {
                         "type": "heading",
-                        "text": "Nine Capabilities Under One Shared Purpose"
+                        "text": "Ten Capabilities Under One Shared Purpose"
                     },
                     {
                         "type": "paragraph",
-                        "text": "We deliberately engineered Belvo as nine cohesive divisions under one corporate entity. When Belvo Digital designs a brand experience, it coordinates directly with Belqora's software engineers. When Capvanta models a capital raise, Fyndra synchronizes the books and Verdict structures the compliance. There are no handoff gaps, no finger-pointing, and no misaligned incentives."
+                        "text": "We deliberately engineered Belvo as ten cohesive divisions under one corporate entity. When Belvo Digital designs a brand experience, it coordinates directly with Belqora's software engineers. When Capvanta models a capital raise, Fyndra synchronizes the books and Verdict structures the compliance. There are no handoff gaps, no finger-pointing, and no misaligned incentives."
                     },
                     {
                         "type": "paragraph",
@@ -482,7 +498,7 @@ class InsightsService:
             },
             {
                 "slug": "lessons-from-building-nine-specialized-divisions",
-                "title": "Lessons From Building Nine Specialized Divisions: Synergy Over Bureaucracy",
+                "title": "Lessons From Building Ten Specialized Divisions: Synergy Over Bureaucracy",
                 "category": "Business Strategy",
                 "category_slug": "business-strategy",
                 "author": "Hrishikesh Mishra",
@@ -490,11 +506,11 @@ class InsightsService:
                 "date": "05 November 2026",
                 "read_time": "7 min read",
                 "featured": False,
-                "summary": "Operating nine specialized divisions under one company requires a delicate balance between division autonomy and ecosystem synergy. Here are the core architectural lessons.",
+                "summary": "Operating ten specialized divisions under one company requires a delicate balance between division autonomy and ecosystem synergy. Here are the core architectural lessons.",
                 "content": [
                     {
                         "type": "paragraph",
-                        "text": "Building one successful business is challenging; managing nine specialized capabilities within one corporate umbrella might sound paradoxical to conventional corporate strategists who preach narrow specialization. Yet, when structured with rigorous corporate discipline, multi-disciplinary cohesion creates compounding competitive advantages."
+                        "text": "Building one successful business is challenging; managing ten specialized capabilities within one corporate umbrella might sound paradoxical to conventional corporate strategists who preach narrow specialization. Yet, when structured with rigorous corporate discipline, multi-disciplinary cohesion creates compounding competitive advantages."
                     },
                     {
                         "type": "heading",
@@ -502,7 +518,7 @@ class InsightsService:
                     },
                     {
                         "type": "paragraph",
-                        "text": "Each division must possess genuine domain mastery. Verdict cannot feel like an adjunct marketing desk; it must operate with the precision and compliance hygiene of an elite legal advisory. Tattva must maintain deep architectural and material aesthetics. But at their foundation, all nine divisions share the identical Belvo operating DNA: high empathy for founders, extreme transparency, and relentless focus on measurable value."
+                        "text": "Each division must possess genuine domain mastery. Verdict cannot feel like an adjunct marketing desk; it must operate with the precision and compliance hygiene of an elite legal advisory. Tattva must maintain deep architectural and material aesthetics. But at their foundation, all ten divisions share the identical Belvo operating DNA: high empathy for founders, extreme transparency, and relentless focus on measurable value."
                     },
                     {
                         "type": "heading",

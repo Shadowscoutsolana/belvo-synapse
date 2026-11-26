@@ -28,17 +28,18 @@
     var FOV = 3.6;
     var particles = [];
 
-    // Exactly 9 Venture Orbital Nodes with Verified Metadata
+    // Exactly 10 Venture Orbital Nodes with Verified Metadata
     var VENTURE_NODES = [
       { id: 1, name: "CAPVANTA", sector: "Business Advisory & Funding", slug: "capvanta", angle: 0, r: 1.45, color: "#8a5cf6" },
-      { id: 2, name: "VERDICT", sector: "Legal Services", slug: "verdict", angle: (Math.PI * 2 / 9) * 1, r: 1.5, color: "#b9a2f5" },
-      { id: 3, name: "KLYRO", sector: "Digital Solutions", slug: "klyro", angle: (Math.PI * 2 / 9) * 2, r: 1.44, color: "#6366f1" },
-      { id: 4, name: "FYNDRA", sector: "Finance & Accounting", slug: "fyndra", angle: (Math.PI * 2 / 9) * 3, r: 1.52, color: "#8a5cf6" },
-      { id: 5, name: "TATTVA", sector: "Interior Design", slug: "tattva", angle: (Math.PI * 2 / 9) * 4, r: 1.46, color: "#b9a2f5" },
-      { id: 6, name: "BELVO DIGITAL", sector: "Digital Marketing & Creative", slug: "belvo-digital", angle: (Math.PI * 2 / 9) * 5, r: 1.5, color: "#ff5a2c" },
-      { id: 7, name: "HRIDAYAM", sector: "Education & Courses", slug: "hridayam", angle: (Math.PI * 2 / 9) * 6, r: 1.45, color: "#b9a2f5" },
-      { id: 8, name: "SAHAYA", sector: "NGO & Social Impact", slug: "sahaya", angle: (Math.PI * 2 / 9) * 7, r: 1.52, color: "#3ddc97" },
-      { id: 9, name: "BELQORA", sector: "SaaS & Business Software", slug: "belqora", angle: (Math.PI * 2 / 9) * 8, r: 1.58, color: "#a855f7" }
+      { id: 2, name: "VERDICT", sector: "Legal Services", slug: "verdict", angle: (Math.PI * 2 / 10) * 1, r: 1.5, color: "#b9a2f5" },
+      { id: 3, name: "KLYRO", sector: "Digital Solutions", slug: "klyro", angle: (Math.PI * 2 / 10) * 2, r: 1.44, color: "#6366f1" },
+      { id: 4, name: "FYNDRA", sector: "Finance & Accounting", slug: "fyndra", angle: (Math.PI * 2 / 10) * 3, r: 1.52, color: "#8a5cf6" },
+      { id: 5, name: "TATTVA", sector: "Interior Design", slug: "tattva", angle: (Math.PI * 2 / 10) * 4, r: 1.46, color: "#b9a2f5" },
+      { id: 6, name: "BELVO DIGITAL", sector: "Digital Marketing & Creative", slug: "belvo-digital", angle: (Math.PI * 2 / 10) * 5, r: 1.5, color: "#ff5a2c" },
+      { id: 7, name: "HRIDAYAM", sector: "Education & Courses", slug: "hridayam", angle: (Math.PI * 2 / 10) * 6, r: 1.45, color: "#b9a2f5" },
+      { id: 8, name: "SAHAYA", sector: "NGO & Social Impact", slug: "sahaya", angle: (Math.PI * 2 / 10) * 7, r: 1.52, color: "#3ddc97" },
+      { id: 9, name: "BELQORA", sector: "SaaS & Business Software", slug: "belqora", angle: (Math.PI * 2 / 10) * 8, r: 1.58, color: "#a855f7" },
+      { id: 10, name: "AMORA", sector: "Personalised & Corporate Gifting", slug: "amora", angle: (Math.PI * 2 / 10) * 9, r: 1.48, color: "#c88da0" }
     ];
 
     function initParticles() {
@@ -137,7 +138,7 @@
         ctx.restore();
       }
 
-      // 3. Project 9 Venture Nodes in 3D
+      // 3. Project 10 Venture Nodes in 3D
       var projectedNodes = [];
       var newlyHovered = null;
 
@@ -507,7 +508,7 @@
   }
 
   // =========================================================================
-  // 6. NINE VENTURES CLEAN HORIZONTAL SLIDER WITH ARROW CONTROLS
+  // 6. TEN VENTURES CLEAN HORIZONTAL SLIDER WITH ARROW CONTROLS
   // =========================================================================
   var vViewport = document.getElementById('v-slider-viewport');
   var vTrack = document.getElementById('v-slider-track');

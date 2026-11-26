@@ -49,7 +49,7 @@ def test_home_page_renders_blueprint_facts(db):
     assert "Mumbai" in html
     assert "Bombay" not in html
     assert "2022" in html
-    assert "9" in html
+    assert "10" in html
     assert "1,000+" in html
     assert "Innovate · Build · Grow" in html
     assert ("By a founder, for the founders" in html or "By the Founder, for the Founder" in html)
@@ -81,7 +81,7 @@ def test_all_public_pages_render(db):
         assert "Bombay" not in html
         assert "Last Verified" in html or "verified" in html.lower()
 
-def test_all_nine_venture_detail_pages(db):
+def test_all_ten_venture_detail_pages(db):
     slugs = [
         "belvo-digital",
         "capvanta",
@@ -91,6 +91,7 @@ def test_all_nine_venture_detail_pages(db):
         "fyndra",
         "belqora",
         "klyro",
+        "amora",
         "sahay"
     ]
     for slug in slugs:
@@ -174,7 +175,7 @@ def test_admin_flow_and_audit_log(db):
         sub_line="By a founder, for the founders.",
         team_size=50,
         interns_trained=1000,
-        one_line_definition="Belvo Ventures Group is a Mumbai-based group of ventures founded by Hrishikesh in 2022. Its nine ventures work across digital marketing, funding support, interiors, coaching, legal support, CA support, software, hardware solutions and social impact, all under one ecosystem.",
+        one_line_definition="Belvo Ventures Group is a Mumbai-based group of ventures founded by Hrishikesh in 2022. Its ten ventures work across digital marketing, funding support, interiors, coaching, legal support, CA support, software, hardware solutions, personalised and corporate gifting, and social impact, all under one ecosystem.",
         long_description="Verified description for founders.",
         db=db
     )
@@ -196,8 +197,8 @@ def test_insights_master_page_structure(db):
     assert "By a Founder, For the Founders" in html or "By a founder, for the founders" in html
     assert "You be the mind. We will be your backbone." in html
 
-    # Exactly 9 ventures with official spelling
-    nine_ventures = [
+    # Exactly 10 ventures with official spelling
+    ten_ventures = [
         "CAPVANTA",
         "VERDICT",
         "KLYRO",
@@ -206,9 +207,10 @@ def test_insights_master_page_structure(db):
         "BELVO DIGITAL",
         "HRIDAYAM",
         "SAHAYA",
-        "BELQORA"
+        "BELQORA",
+        "AMORA"
     ]
-    for v in nine_ventures:
+    for v in ten_ventures:
         assert v in html, f"Venture {v} missing in Insights page"
 
     # Belqora 12 categories

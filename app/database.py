@@ -5,7 +5,10 @@ from app.config import settings
 # Normalize DATABASE_URL for standard SQLAlchemy driver (psycopg2 for Postgres, sqlite3 for SQLite)
 db_url = settings.DATABASE_URL
 if db_url.startswith("postgresql+asyncpg"):
-    db_url = db_url.replace("postgresql+asyncpg", "postgresql+psycopg2")
+    db_url = db_url.replace("postgresql+asyncpg", "postgresql+psycopg2", 1)
+elif db_url.startswith(("postgresql://", "postgres://")):
+    # SQLAlchemy 2.1+ maps bare postgresql:// to psycopg (v3); we ship psycopg2
+    db_url = "postgresql+psycopg2://" + db_url.split("://", 1)[1]
 elif db_url.startswith("sqlite+aiosqlite"):
     db_url = db_url.replace("sqlite+aiosqlite", "sqlite")
 

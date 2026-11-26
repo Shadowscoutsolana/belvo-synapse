@@ -64,7 +64,7 @@ def about_page(request: Request, db: Session = Depends(get_db)):
         context={
             "company": company,
             "seo_title": "About Belvo Ventures Group | Mumbai Ecosystem",
-            "meta_description": "Belvo Ventures Group began on 14 February 2022 in Mumbai, founded by Hrishikesh. Operating 9 divisions with over 1,000 interns trained.",
+            "meta_description": "Belvo Ventures Group began on 14 February 2022 in Mumbai, founded by Hrishikesh. Operating 10 divisions with over 1,000 interns trained.",
             "canonical_url": f"{settings.BASE_URL}/about"
         }
     )
@@ -78,8 +78,8 @@ def ventures_directory(request: Request, db: Session = Depends(get_db)):
         name="public/ventures.html",
         context={
             "ventures": ventures,
-            "seo_title": "The 9 Operating Divisions | Belvo Ventures Group",
-            "meta_description": "Explore the nine specialized divisions of Belvo Ventures Group across digital marketing, funding support, software, interiors, and more.",
+            "seo_title": "The 10 Operating Divisions | Belvo Ventures Group",
+            "meta_description": "Explore the ten specialized divisions of Belvo Ventures Group across digital marketing, funding support, software, interiors, gifting and more.",
             "canonical_url": f"{settings.BASE_URL}/ventures"
         }
     )
@@ -147,6 +147,7 @@ def products_services_page(request: Request, db: Session = Depends(get_db)):
         "belqora",
         "klyro",
         "hridayam",
+        "amora",
         "sahay"
     ]
     order_map = {slug: idx for idx, slug in enumerate(ORDER)}
@@ -161,7 +162,7 @@ def products_services_page(request: Request, db: Session = Depends(get_db)):
             "belqora": BELQORA_ECOSYSTEM,
             "belqora_total": sum(len(c["products"]) for c in BELQORA_ECOSYSTEM),
             "seo_title": "Products & Services | Belvo Ventures Group",
-            "meta_description": "Directory of capabilities and services offered across Belvo Ventures Group's nine divisions.",
+            "meta_description": "Directory of capabilities and services offered across Belvo Ventures Group's ten divisions.",
             "canonical_url": f"{settings.BASE_URL}/products-services"
         }
     )
@@ -205,7 +206,7 @@ def insights_page(request: Request, db: Session = Depends(get_db)):
             "articles": articles,
             "featured_article": featured_article,
             "seo_title": "Belvo Insights | Company Story, Ecosystem & Perspectives",
-            "meta_description": "Official company story, nine-venture ecosystem architecture, and founder insights from Belvo Ventures Group, Mumbai.",
+            "meta_description": "Official company story, ten-venture ecosystem architecture, and founder insights from Belvo Ventures Group, Mumbai.",
             "canonical_url": f"{settings.BASE_URL}/insights"
         }
     )

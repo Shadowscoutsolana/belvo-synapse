@@ -11,7 +11,7 @@
 
   <!-- OpenGraph -->
   <meta property="og:title" content="{{ seo_title or title or 'Belvo Ventures Group' }}">
-  <meta property="og:description" content="{{ meta_description or 'Official verified source of truth for Belvo Ventures Group and its nine specialized divisions.' }}">
+  <meta property="og:description" content="{{ meta_description or 'Official verified source of truth for Belvo Ventures Group and its ten specialized divisions.' }}">
   <meta property="og:type" content="website">
   <meta property="og:url" content="{{ canonical_url or 'https://belvosynapse.com' }}">
   <meta property="og:site_name" content="Belvo Synapse">
@@ -27,7 +27,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/static/css/site.css?v=4">
+  <link rel="stylesheet" href="/static/css/site.css?v=5">
   <script>document.documentElement.classList.add('js');</script>
 
   <!-- Schema.org JSON-LD Structured Data Block -->
@@ -46,7 +46,7 @@
       <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false">Menu</button>
       <nav class="nav" id="site-nav" aria-label="Primary">
         <a href="/about" {% if path == '/about' %}aria-current="page"{% endif %}>About</a>
-        <a href="/ventures" {% if path.startswith('/ventures') %}aria-current="page"{% endif %}>Ventures (9)</a>
+        <a href="/ventures" {% if path.startswith('/ventures') %}aria-current="page"{% endif %}>Ventures (10)</a>
         <a href="/products-services" {% if path == '/products-services' %}aria-current="page"{% endif %}>Products &amp; Services</a>
         <a href="/leadership" {% if path == '/leadership' %}aria-current="page"{% endif %}>Leadership</a>
         <a href="/achievements" {% if path == '/achievements' %}aria-current="page"{% endif %}>Achievements</a>
@@ -71,49 +71,76 @@
   </aside>
 
   <footer class="site-footer">
+    <div class="foot-glow" aria-hidden="true"></div>
     <div class="wrap">
-      <div class="foot-brand" aria-hidden="true"><img class="foot-logo" src="/static/img/belvo-icon.png" alt="" width="160" height="160">belvo<sup>®</sup></div>
-      <div class="foot-grid">
+
+      <!-- Call to action -->
+      <div class="foot-cta">
         <div>
-          <h4>BELVO VENTURES GROUP</h4>
+          <span class="foot-kicker"><span class="foot-pulse"></span>Let’s build together</span>
+          <h2 class="foot-cta-title">You be the mind.<br><span class="foot-grad">We’ll be your backbone.</span></h2>
+        </div>
+        <div class="foot-cta-actions">
+          <a href="/contact" class="btn foot-btn">Start a conversation <span class="arrow">→</span></a>
+          <a href="mailto:contact@belvoventures.com" class="foot-mail">contact@belvoventures.com</a>
+        </div>
+      </div>
+
+      <div class="foot-grid">
+        <div class="foot-about">
+          <a href="/" class="foot-id" aria-label="Belvo Ventures Group — home">
+            <img class="foot-logo" src="/static/img/belvo-icon.png" alt="" width="64" height="64">
+            <span><b>belvo</b><small>BELVO VENTURES GROUP</small></span>
+          </a>
           <p class="about">
-            Belvo Ventures Group is a Mumbai-based group of ventures founded by Hrishikesh in 2022. Its nine ventures work across digital marketing, funding support, interiors, coaching, legal support, CA support, software, hardware solutions and social impact, all under one ecosystem.
+            Belvo Ventures Group is a Mumbai-based group of ventures founded by Hrishikesh in 2022. Its ten ventures work across digital marketing, funding support, interiors, coaching, legal support, CA support, software, hardware solutions, personalised and corporate gifting, and social impact, all under one ecosystem.
           </p>
-          <div class="chips">
-            <span>Founded 14 Feb 2022</span>
-            <span>Mumbai, India</span>
-            <span>9 Specialized Divisions</span>
-            <span>50 Team Members</span>
-            <span>1,000+ Interns Trained</span>
+          <div class="foot-stats">
+            <div><b>2022</b><span>Founded 14 Feb</span></div>
+            <div><b>10</b><span>Divisions</span></div>
+            <div><b>50</b><span>Team members</span></div>
+            <div><b>1,000+</b><span>Interns trained</span></div>
           </div>
         </div>
 
         <div>
-          <h4>The 9 Divisions</h4>
-          <ul>
-            <li><a href="/ventures/belvo-digital">Belvo Digital</a></li>
-            <li><a href="/ventures/capvanta">Capvanta</a></li>
-            <li><a href="/ventures/tatva">Fyndra</a></li>
-            <li><a href="/ventures/hridayam">Verdict</a></li>
-            <li><a href="/ventures/verdict">Tatva</a></li>
-            <li><a href="/ventures/fyndra">Belqora</a></li>
-            <li><a href="/ventures/belqora">Klyro</a></li>
-            <li><a href="/ventures/klyro">Hridyam</a></li>
-            <li><a href="/ventures/sahay">Sahay (NGO)</a></li>
-          </ul>
+          <h4>The 10 Divisions</h4>
+          <ol class="foot-divs">
+            <li><a href="/ventures/belvo-digital"><i>01</i>Belvo Digital</a></li>
+            <li><a href="/ventures/capvanta"><i>02</i>Capvanta</a></li>
+            <li><a href="/ventures/fyndra"><i>03</i>Fyndra</a></li>
+            <li><a href="/ventures/verdict"><i>04</i>Verdict</a></li>
+            <li><a href="/ventures/tatva"><i>05</i>Tatva</a></li>
+            <li><a href="/ventures/belqora"><i>06</i>Belqora</a></li>
+            <li><a href="/ventures/klyro"><i>07</i>Klyro</a></li>
+            <li><a href="/ventures/hridayam"><i>08</i>Hridayam</a></li>
+            <li><a href="/ventures/amora"><i>09</i>Amora</a></li>
+            <li><a href="/ventures/sahay"><i>10</i>Sahay <em>NGO</em></a></li>
+          </ol>
         </div>
 
         <div>
-          <h4>AI &amp; Machine Endpoints</h4>
-          <ul>
+          <h4>Explore</h4>
+          <ul class="foot-links">
+            <li><a href="/about">About</a></li>
+            <li><a href="/leadership">Leadership</a></li>
+            <li><a href="/achievements">Achievements</a></li>
+            <li><a href="/insights">Insights</a></li>
+            <li><a href="/careers">Careers</a></li>
+            <li><a href="/faq">FAQ</a></li>
             <li><a href="/admin/login">Admin Control Center</a></li>
           </ul>
         </div>
       </div>
+    </div>
 
+    <!-- Oversized gradient wordmark -->
+    <div class="foot-word" aria-hidden="true">belvo<sup>®</sup></div>
+
+    <div class="wrap">
       <div class="foot-base">
-        <p>© 2026 Belvo Ventures Group. All 9 ventures are divisions of one company. Headquartered in Mumbai, India.</p>
-        <p>Innovate · Build · Grow</p>
+        <p>© 2026 Belvo Ventures Group. All 10 ventures are divisions of one company. Headquartered in Mumbai, India.</p>
+        <p class="foot-motto">Innovate · Build · Grow</p>
       </div>
     </div>
   </footer>

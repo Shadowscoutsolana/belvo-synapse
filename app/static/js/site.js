@@ -490,7 +490,7 @@
     canvas.width = W * dpr; canvas.height = H * dpr;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     if (small) { cx = W * 0.5; cy = H * 0.28; scale = Math.min(W * 0.4, H * 0.22); }
-    else { cx = W * 0.7; cy = H * 0.45; scale = Math.min(W * 0.25, H * 0.36); }
+    else { cx = W * 0.8; cy = H * 0.45; scale = Math.min(W * 0.25, H * 0.36); }
     if (!running) draw();
   }
 

@@ -16,7 +16,7 @@ Belvo Synapse is an authoritative, server-rendered knowledge repository and disc
 
 - **Backend / Web Server:** FastAPI + Jinja2 Server-Side Rendering (guaranteeing full HTML responses without JavaScript hydration dependencies for AI crawlers).
 - **Database:** PostgreSQL (with Asyncpg / Psycopg2) and seamless local SQLite fallback (`sqlite+aiosqlite`).
-- **Data Integrity & Compliance:** Enforces blueprint guardrails (Strictly "Mumbai", 9 ventures are divisions of one company, no legal registration numbers or codes).
+- **Data Integrity & Compliance:** Enforces blueprint guardrails (Strictly "Mumbai", 10 ventures are divisions of one company, no legal registration numbers or codes).
 - **SEO & Machine Discoverability:**
   - Dynamic `Schema.org` JSON-LD (`Organization` with `department` subdivisions, `Person`, `FAQPage`, `BreadcrumbList`).
   - Crawler-optimized `/robots.txt` explicitly permitting `GPTBot`, `ClaudeBot`, `PerplexityBot`, `Google-Extended`, `Bingbot`, while blocking `/admin/` and `/api/`.
@@ -41,7 +41,7 @@ pip install -r requirements.txt
 
 ### 3. Database Initialization & Seeding
 ```powershell
-# Seeds the database with all 9 ventures, company facts, founder profile, and question bank
+# Seeds the database with all 10 ventures, company facts, founder profile, and question bank
 python -m app.seed
 ```
 

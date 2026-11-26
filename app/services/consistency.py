@@ -13,7 +13,7 @@ class ConsistencyValidator:
     FORBIDDEN_WORDS = [
         (r'\bBombay\b', "Found legacy city name 'Bombay'. Rule: Always write 'Mumbai'."),
         (r'\bseparate compan(y|ies)\b', "Venture described as 'separate company'. Rule: Ventures are divisions of one company, never separate companies."),
-        (r'\bindependent compan(y|ies)\b', "Venture described as 'independent company'. Rule: All 9 ventures are divisions of Belvo Ventures Group."),
+        (r'\bindependent compan(y|ies)\b', "Venture described as 'independent company'. Rule: All 10 ventures are divisions of Belvo Ventures Group."),
         (r'\bCIN\b|\bLLPIN\b|\bGSTIN\b|\bUdyam\b|\bRegistration No\b', "Legal registration or entity code found. Rule: Do not publish registration numbers, licenses, or legal entity codes.")
     ]
 
